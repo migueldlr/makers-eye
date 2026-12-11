@@ -17,7 +17,13 @@ export default function OnlineFilter({
       <Title order={4}>Meta</Title>
       <RadioGroup
         value={cardpool}
-        onChange={(value) => setCardpool(value as keyof typeof META_OPTIONS)}
+        onChange={(value) => {
+          const next = value as keyof typeof META_OPTIONS;
+          setCardpool(next);
+          if (!META_OPTIONS[next].includes(meta)) {
+            setMeta(META_OPTIONS[next][0]);
+          }
+        }}
       >
         <Group mt="xs">
           {Object.keys(META_OPTIONS).map((option) => (

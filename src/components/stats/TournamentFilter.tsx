@@ -51,6 +51,7 @@ export const META_OPTIONS = {
     "24.12",
   ],
   Startup: ["26.03", "25.04"],
+  Eternal: ["26.03"],
 };
 
 export default function TournamentFilter({
@@ -269,7 +270,7 @@ function AccordionPanelContent_raw({
             onlineSelected.includes(t.location ?? "Paper"),
         )
         .filter((t) => t.meta === metaSelected),
-    [regionsSelected, onlineSelected, metaSelected],
+    [regionsSelected, onlineSelected, metaSelected, cardpoolSelected],
   );
   return (
     <>

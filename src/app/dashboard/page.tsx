@@ -25,7 +25,6 @@ import { User } from "@supabase/supabase-js";
 import {
   DEFAULT_FORMAT,
   DEFAULT_META,
-  DEFAULT_STARTUP_META,
   LOCATION_OPTIONS,
   normalizeUrl,
   parseUrl,
@@ -394,8 +393,10 @@ export default function Dashboard() {
           value={cardpool}
           setValue={(value) => {
             setCardpool(value ?? DEFAULT_FORMAT);
-            if (value === "Startup") {
-              setMeta(DEFAULT_STARTUP_META);
+            const metas =
+              META_OPTIONS[value as keyof typeof META_OPTIONS] ?? null;
+            if (metas && !metas.includes(meta)) {
+              setMeta(metas[0]);
             }
           }}
         />
