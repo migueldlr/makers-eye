@@ -99,6 +99,24 @@ const ID_MAPPING = {
   "Melies U: Only the Brightest": "Méliès",
   "Editorial Division: Ad Nihilum": "ED",
   "The Syndicate: Profit over Principle": "Syndicate",
+
+  // Eternal
+  "Andromeda: Dispossessed Ristie": "Andy",
+  "Apex: Invasive Predator": "Apex",
+  'Armand "Geist" Walker: Tech Lord': "Geist",
+  "Armand “Geist” Walker: Tech Lord": "Geist",
+  "Cerebral Imaging: Infinite Frontiers": "CI",
+  "Gagarin Deep Space: Expanding the Horizon": "Gagarin",
+  "Hayley Kaplan: Universal Scholar": "Hayley",
+  "Industrial Genomics: Growing Solutions": "IG",
+  "Jinteki: Replicating Perfection": "RP",
+  "MaxX: Maximum Punk Rock": "MaxX",
+  "NBN: Controlling the Message": "CtM",
+  "Null: Whistleblower": "Null",
+  "Skorpios Defense Systems: Persuasive Power": "Skorpios",
+  "Titan Transnational: Investing In Your Future": "Titan",
+  "Valencia Estevez: The Angel of Cayambe": "Val",
+  "Whizzard: Master Gamer": "Whizzard",
 };
 
 const FACTION_MAPPING = {
@@ -184,6 +202,23 @@ const FACTION_MAPPING = {
 
   Catalyst: "_Neutral",
   Syndicate: "_Neutral",
+
+  // Eternal
+  Andy: "Criminal",
+  Apex: "Apex",
+  Geist: "Criminal",
+  CI: "HB",
+  Gagarin: "Weyland",
+  Hayley: "Shaper",
+  IG: "Jinteki",
+  RP: "Jinteki",
+  MaxX: "Anarch",
+  CtM: "NBN",
+  Null: "Anarch",
+  Skorpios: "Weyland",
+  Titan: "Weyland",
+  Val: "Anarch",
+  Whizzard: "Anarch",
 };
 
 // Full identity name to faction mapping from NetrunnerDB API
